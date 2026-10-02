@@ -1,6 +1,6 @@
 # Historias y responsables
 
-Estado al 2 de octubre de 2026. Fuente: backlog y pull requests de la organización tds-g6-2s2026 en GitHub. Planilla original: [historias-y-responsables.xlsx](https://github.com/tds-g6-2s2026/udesa-x-docs/blob/main/entrega-intermedia/historias-y-responsables.xlsx).
+Estado al 2 de octubre de 2026. Fuente: backlog y pull requests de la organización tds-g6-2s2026 en GitHub. Planilla original: [historias-y-responsables.xlsx](https://github.com/tds-g6-2s2026/udesa-x-docs/raw/main/entrega-intermedia/historias-y-responsables.xlsx).
 
 ## Resumen
 
