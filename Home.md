@@ -12,4 +12,4 @@ Documentación de la entrega intermedia de UdeSA-X, el clon mobile de X/Twitter 
 
 ## Archivos originales
 
-- Planilla de historias: [historias-y-responsables.xlsx](https://github.com/tds-g6-2s2026/udesa-x-docs/blob/main/entrega-intermedia/historias-y-responsables.xlsx)
+- Planilla de historias: [historias-y-responsables.xlsx](https://github.com/tds-g6-2s2026/udesa-x-docs/raw/main/entrega-intermedia/historias-y-responsables.xlsx)
