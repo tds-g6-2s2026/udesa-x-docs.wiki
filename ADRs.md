@@ -1,0 +1,22 @@
+# ADRs
+
+Registro de decisiones de arquitectura de UdeSA-X. Cada ADR tiene estado, fecha, alcance, contexto, decisión, alternativas y consecuencias, en el formato de Michael Nygard. Es el mismo formato de la plantilla [ADR-template_es-ES](https://github.com/pmerson/ADR-template/blob/master/ADR-template_es-ES.md): lo que esa plantilla llama "Justificación" acá está repartido entre "Contexto" y "Alternativas".
+
+Estas decisiones ya estaban tomadas e implementadas. Se registraron el 2 de octubre de 2026 a partir del código, las guías de cada repositorio y los pull requests. La fecha de cada una es la del primer cambio que la puso en práctica.
+
+| Número | Decisión | Fecha | Estado |
+|---|---|---|---|
+| [[ADR-0001]] | Microservicios por contexto acotado, no por épica | 2026-08-11 | Aceptada |
+| [[ADR-0002]] | Una base de datos por servicio, sin claves foráneas entre servicios | 2026-08-19 | Aceptada |
+| [[ADR-0003]] | PostgreSQL como fuente de verdad y Redis para datos que vencen | 2026-08-13 | Aceptada |
+| [[ADR-0004]] | Python con FastAPI y SQLAlchemy 2.0 sincrónico | 2026-08-11 | Aceptada |
+| [[ADR-0005]] | admin-service escrito en Go | 2026-09-17 | Aceptada |
+| [[ADR-0006]] | Sesiones con JWT firmado y revocable | 2026-08-16 | Aceptada |
+| [[ADR-0007]] | API gateway propio con verificación central del token | 2026-09-14 | Aceptada |
+| [[ADR-0008]] | La base garantiza unicidad, idempotencia y contadores | 2026-08-13 | Aceptada |
+| [[ADR-0009]] | Paginación por cursor en las listas | 2026-08-31 | Aceptada |
+| [[ADR-0010]] | Comunicación sincrónica entre servicios, en lote y con falla cerrada | 2026-09-10 | Aceptada |
+| [[ADR-0011]] | Baja lógica de usuarios y posts | 2026-08-18 | Aceptada |
+| [[ADR-0012]] | Despliegue en el cluster EKS compartido de la cátedra | 2026-10-02 | Aceptada |
+| [[ADR-0013]] | Testing con dependencias inyectadas, base real y mínimo de cobertura | 2026-09-04 | Aceptada |
+| [[ADR-0014]] | App mobile con Expo, TanStack Query y Zustand | 2026-08-25 | Aceptada |
